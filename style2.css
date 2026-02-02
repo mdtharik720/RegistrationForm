@@ -1,0 +1,32 @@
+table{
+	width:350px;;
+	border:15px solid #0A91DB;
+	}
+#h2{
+	padding-left:80px;
+	padding-top:20px;
+}
+.input{
+	width:280px;
+	height:25px;
+	border-radius:10px;
+	margin:5px;
+	}
+#b1{
+	width:280px;
+	height:25px;
+	border-radius:10px;
+	background-color:#E56A6B;
+	color:white;
+	margin-top:9px;
+	margin-left:7px;
+	margin-bottom:15px;
+	cursor:pointer;
+	
+	
+	
+}
+.required-star {
+  color: red;
+  font-weight: bold;
+}
